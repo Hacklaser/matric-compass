@@ -1,0 +1,90 @@
+const sources=[{"id":"uni-cut","url":"https://www.cut.ac.za/application-process","kind":"admissions","redirectHosts":["cut.ac.za"]},{"id":"uni-ufs","url":"https://www.ufs.ac.za/prospective/study-at-ufs","kind":"admissions","redirectHosts":["ufs.ac.za"]},{"id":"uni-ump","url":"https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications.aspx","kind":"admissions","redirectHosts":["ump.ac.za"]},{"id":"uni-ukzn","url":"https://studyatukzn.ukzn.ac.za/apply-at-ukzn/how-to-apply/","kind":"admissions","redirectHosts":["www.studyatukzn.ukzn.ac.za"]},{"id":"uni-dut","url":"https://www.dut.ac.za/student_services/student_registration/how_to/","kind":"admissions","redirectHosts":["dut.ac.za"]},{"id":"uni-mut","url":"https://www.mut.ac.za/prospective-students/study-at-mut/how-to-apply-to-mut/","kind":"admissions","redirectHosts":["mut.ac.za"]},{"id":"uni-unizulu","url":"https://www.unizulu.ac.za/office-of-the-registrar/admissions/","kind":"admissions","redirectHosts":["unizulu.ac.za"]},{"id":"uni-ul","url":"https://www.ul.ac.za/study-with-us-university-of-limpopo-2027-application-now-open/","kind":"admissions","redirectHosts":["ul.ac.za"]},{"id":"uni-univen","url":"https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/","kind":"admissions","redirectHosts":["univen.ac.za"]},{"id":"uni-cput","url":"https://www.cput.ac.za/study-at-cput/undergraduate/apply","kind":"admissions","redirectHosts":["cput.ac.za"]},{"id":"uni-uct","url":"https://undergrad.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure","kind":"admissions","redirectHosts":["www.undergrad.uct.ac.za"]},{"id":"uni-su","url":"https://www.su.ac.za/en/apply/undergrad/apply-0/how-apply","kind":"admissions","redirectHosts":["su.ac.za"]},{"id":"uni-uwc","url":"https://www.uwc.ac.za/admission-and-financial-aid/apply/undergraduate-applications","kind":"admissions","redirectHosts":["uwc.ac.za"]},{"id":"uni-spu","url":"https://www.spu.ac.za/index.php/how-to-apply/","kind":"admissions","redirectHosts":["spu.ac.za"]},{"id":"uni-nmu","url":"https://www.mandela.ac.za/getmedia/a2444ae4-f32e-458e-ad9a-ebfa6c7864e7/01guidelines?disposition=attachment","kind":"admissions","redirectHosts":["mandela.ac.za"]},{"id":"uni-ru","url":"https://www.ru.ac.za/admissiongateway/","kind":"admissions","redirectHosts":["ru.ac.za"]},{"id":"uni-ufh","url":"https://www.ufh.ac.za/apply/apply-undergraduate","kind":"admissions","redirectHosts":["ufh.ac.za"]},{"id":"uni-wsu","url":"https://www.wsu.ac.za/index.php/af/application-and-registration/how-to-apply-the-process","kind":"admissions","redirectHosts":["wsu.ac.za"]},{"id":"uni-wits","url":"https://www.wits.ac.za/undergraduate/apply-to-wits/","kind":"admissions","redirectHosts":["wits.ac.za"]},{"id":"uni-unisa","url":"https://unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Apply-for-admission","kind":"admissions","redirectHosts":["www.unisa.ac.za"]},{"id":"uni-tut","url":"https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/","kind":"admissions","redirectHosts":["tut.ac.za"]},{"id":"uni-up","url":"https://www.up.ac.za/undergraduate","kind":"admissions","redirectHosts":["up.ac.za"]},{"id":"uni-uj","url":"https://www.uj.ac.za/admission-aid/undergraduate/important-information-before-you-apply/","kind":"admissions","redirectHosts":["uj.ac.za"]},{"id":"uni-vut","url":"https://vut.ac.za/how-to-apply/","kind":"admissions","redirectHosts":["www.vut.ac.za"]},{"id":"uni-smu","url":"https://www.smu.ac.za/students/apply/online-application/","kind":"admissions","redirectHosts":["smu.ac.za"]},{"id":"uni-nwu","url":"https://studies.nwu.ac.za/studies/apply","kind":"admissions","redirectHosts":["www.studies.nwu.ac.za"]},{"id":"tvet-buffalo-city","url":"https://www.bccollege.co.za","kind":"admissions","redirectHosts":["bccollege.co.za"]},{"id":"tvet-eastcape-midlands","url":"https://www.emcol.co.za","kind":"admissions","redirectHosts":["emcol.co.za"]},{"id":"tvet-ikhala","url":"https://www.ikhalacollege.co.za","kind":"admissions","redirectHosts":["ikhalacollege.co.za"]},{"id":"tvet-ingwe","url":"https://www.ingwecollege.co.za","kind":"admissions","redirectHosts":["ingwecollege.co.za"]},{"id":"tvet-king-hintsa","url":"https://www.khc.edu.za/","kind":"admissions","redirectHosts":["khc.edu.za"]},{"id":"tvet-king-sabata-dalindyebo","url":"https://ksdcollege.edu.za/","kind":"admissions","redirectHosts":["www.ksdcollege.edu.za"]},{"id":"tvet-lovedale","url":"https://www.lovedalecollege.co.za","kind":"admissions","redirectHosts":["lovedalecollege.co.za"]},{"id":"tvet-port-elizabeth","url":"https://www.pecollege.edu.za","kind":"admissions","redirectHosts":["pecollege.edu.za"]},{"id":"tvet-flavius-mareka","url":"https://www.flaviusmareka.net","kind":"admissions","redirectHosts":["flaviusmareka.net"]},{"id":"tvet-goldfields","url":"https://www.goldfieldsfet.edu.za","kind":"admissions","redirectHosts":["goldfieldsfet.edu.za"]},{"id":"tvet-maluti","url":"https://www.malutifet.org.za","kind":"admissions","redirectHosts":["malutifet.org.za"]},{"id":"tvet-motheo","url":"https://www.motheofet.co.za","kind":"admissions","redirectHosts":["motheofet.co.za"]},{"id":"tvet-central-johannesburg","url":"https://cjc.edu.za","kind":"admissions","redirectHosts":["www.cjc.edu.za"]},{"id":"tvet-ekurhuleni-east","url":"https://www.eec.edu.za","kind":"admissions","redirectHosts":["eec.edu.za"]},{"id":"tvet-ekurhuleni-west","url":"https://www.ewc.edu.za","kind":"admissions","redirectHosts":["ewc.edu.za"]},{"id":"tvet-sedibeng","url":"https://www.sedcol.co.za","kind":"admissions","redirectHosts":["sedcol.co.za"]},{"id":"tvet-south-west-gauteng","url":"https://www.swgc.co.za","kind":"admissions","redirectHosts":["swgc.co.za"]},{"id":"tvet-tshwane-north","url":"https://tnc.edu.za","kind":"admissions","redirectHosts":["www.tnc.edu.za"]},{"id":"tvet-tshwane-south","url":"https://www.tsc.edu.za","kind":"admissions","redirectHosts":["tsc.edu.za"]},{"id":"tvet-western","url":"https://www.westcol.co.za","kind":"admissions","redirectHosts":["westcol.co.za"]},{"id":"tvet-coastal","url":"https://www.coastalkzn.co.za/","kind":"admissions","redirectHosts":["coastalkzn.co.za"]},{"id":"tvet-elangeni","url":"https://www.efet.co.za","kind":"admissions","redirectHosts":["efet.co.za"]},{"id":"tvet-esayidi","url":"https://www.esayidifet.co.za","kind":"admissions","redirectHosts":["esayidifet.co.za"]},{"id":"tvet-majuba","url":"https://www.majuba.edu.za","kind":"admissions","redirectHosts":["majuba.edu.za"]},{"id":"tvet-mnambithi","url":"https://www.mnambithicollege.co.za/","kind":"admissions","redirectHosts":["mnambithicollege.co.za"]},{"id":"tvet-mthashana","url":"https://www.mthashanafet.co.za","kind":"admissions","redirectHosts":["mthashanafet.co.za"]},{"id":"tvet-thekwini","url":"https://www.thekwinicollege.co.za","kind":"admissions","redirectHosts":["thekwinicollege.co.za"]},{"id":"tvet-umfolozi","url":"https://www.umfolozicollege.co.za","kind":"admissions","redirectHosts":["umfolozicollege.co.za"]},{"id":"tvet-umgungundlovu","url":"https://www.ufetc.edu.za","kind":"admissions","redirectHosts":["ufetc.edu.za"]},{"id":"tvet-capricorn","url":"https://www.capricorncollege.edu.za","kind":"admissions","redirectHosts":["capricorncollege.edu.za"]},{"id":"tvet-lephalale","url":"https://www.lephalalefetcollege.co.za","kind":"admissions","redirectHosts":["lephalalefetcollege.co.za"]},{"id":"tvet-letaba","url":"https://www.letabafet.co.za","kind":"admissions","redirectHosts":["letabafet.co.za"]},{"id":"tvet-mopani-south-east","url":"https://www.mopanicollege.edu.za","kind":"admissions","redirectHosts":["mopanicollege.edu.za"]},{"id":"tvet-sekhukhune","url":"https://www.sekfetcol.co.za","kind":"admissions","redirectHosts":["sekfetcol.co.za"]},{"id":"tvet-vhembe","url":"https://www.vhembefet.co.za","kind":"admissions","redirectHosts":["vhembefet.co.za"]},{"id":"tvet-waterberg","url":"https://www.waterbergcollege.co.za","kind":"admissions","redirectHosts":["waterbergcollege.co.za"]},{"id":"tvet-ehlanzeni","url":"https://www.ehlanzenicollege.co.za","kind":"admissions","redirectHosts":["ehlanzenicollege.co.za"]},{"id":"tvet-gert-sibande","url":"https://www.gscollege.co.za","kind":"admissions","redirectHosts":["gscollege.co.za"]},{"id":"tvet-nkangala","url":"https://www.nkangalafet.edu.za","kind":"admissions","redirectHosts":["nkangalafet.edu.za"]},{"id":"tvet-northern-cape-rural","url":"https://www.ncrfet.edu.za","kind":"admissions","redirectHosts":["ncrfet.edu.za"]},{"id":"tvet-northern-cape-urban","url":"https://www.ncufetcollege.edu.za","kind":"admissions","redirectHosts":["ncufetcollege.edu.za"]},{"id":"tvet-orbit","url":"https://www.orbitcollege.co.za","kind":"admissions","redirectHosts":["orbitcollege.co.za"]},{"id":"tvet-taletso","url":"https://www.taletso.edu.za/","kind":"admissions","redirectHosts":["taletso.edu.za"]},{"id":"tvet-vuselela","url":"https://www.vuselelacollege.co.za","kind":"admissions","redirectHosts":["vuselelacollege.co.za"]},{"id":"tvet-boland","url":"https://bolandcollege.com/","kind":"admissions","redirectHosts":["www.bolandcollege.com"]},{"id":"tvet-college-of-cape-town","url":"https://www.cct.edu.za","kind":"admissions","redirectHosts":["cct.edu.za"]},{"id":"tvet-false-bay","url":"https://falsebaycollege.co.za/study-here/apply-now/","kind":"admissions","redirectHosts":["www.falsebaycollege.co.za"]},{"id":"tvet-northlink","url":"https://www.northlink.co.za/","kind":"admissions","redirectHosts":["northlink.co.za"]},{"id":"tvet-south-cape","url":"https://sccollege.co.za/apply-for-2026/","kind":"admissions","redirectHosts":["www.sccollege.co.za"]},{"id":"tvet-west-coast","url":"https://www.westcoastcollege.co.za/","kind":"admissions","redirectHosts":["westcoastcollege.co.za"]},{"id":"fund-nsfas-bursary","url":"https://www.nsfas.org.za/content/index.html","kind":"funding","redirectHosts":["nsfas.org.za"]},{"id":"fund-nsfas-loan","url":"https://www.nsfas.org.za/content/downloads/NSFAS_2027_Applications_FAQ_Booklet_v2.pdf","kind":"funding","redirectHosts":["nsfas.org.za"]},{"id":"fund-bvm","url":"https://bvm.gov.za/2026/11/26/mayoral-bursary-fund-2026-study-in-2027-applications-now-open/","kind":"funding","redirectHosts":["www.bvm.gov.za"]},{"id":"fund-exxaro","url":"https://exxaro-learnership.erecruit.co/candidateapp/Jobs/View/EXX261118-1","kind":"funding","redirectHosts":["www.exxaro-learnership.erecruit.co"]},{"id":"fund-funza","url":"https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx","kind":"funding","redirectHosts":["education.gov.za"]},{"id":"fund-dsac","url":"https://www.dsac.gov.za/call-applications-dsac-bursaries-heritage-related-studies-2027","kind":"funding","redirectHosts":["dsac.gov.za"]},{"id":"fund-lgseta","url":"https://lgseta.org.za/wp-content/uploads/2026/11/Bursary-Advert-2027-.pdf","kind":"funding","redirectHosts":["www.lgseta.org.za"]},{"id":"fund-etdp-ufs","url":"https://www.ufs.ac.za/kovsielife/unlisted/bursaries/outside-bursaries","kind":"funding","redirectHosts":["ufs.ac.za"]},{"id":"fund-sarao-bsc","url":"https://www.sarao.ac.za/wp-content/uploads/2026/05/Application-Guide-for-SARAO-BSc-and-BEng-Undergraduate-Scholarships-for-2027.pdf","kind":"funding","redirectHosts":["sarao.ac.za"]},{"id":"fund-sasria","url":"https://bursary.sasria.co.za/","kind":"funding","redirectHosts":["www.bursary.sasria.co.za"]},{"id":"fund-wits-external","url":"https://www.wits.ac.za/study-at-wits/fees-and-funding/financial-aid/undergraduate-funding/external-bursaries/","kind":"funding","redirectHosts":["wits.ac.za"]},{"id":"intake28-wsu-intake28","url":"https://www.wsu.ac.za/images/2027_SENATE_approved_Calendar_Wizard_-_for_publication_-_2026-11-17.pdf","kind":"admissions","redirectHosts":[]},{"id":"intake28-su-bdatsci","url":"https://www.su.ac.za/en/faculties/economy/departments/data-science/application-process","kind":"admissions","redirectHosts":[]},{"id":"intake28-harmony","url":"https://www.harmony.co.za/careers/opportunities-for-students/","kind":"funding","redirectHosts":[]},{"id":"intake28-nedbank","url":"https://cib.nedbank.co.za/content/nedbank/za/en/group/careers/graduates-and-bursaries.html","kind":"funding","redirectHosts":[]},{"id":"intake28-liberty","url":"https://www.liberty.co.za/careers","kind":"funding","redirectHosts":[]},{"id":"intake28-wcp-masakhi","url":"https://www.westerncape.gov.za/infrastructure/service/masakhisizwe-bursary-programme","kind":"funding","redirectHosts":[]}];
+const basics={"X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer","X-Frame-Options":"DENY","Permissions-Policy":"camera=(), microphone=(), geolocation=()","Content-Security-Policy":"frame-ancestors 'none'"};
+const maximum=384*1024;
+function respond(body,type,more={}){return new Response(body,{encodeBody:more["Content-Encoding"]?"manual":"automatic",headers:{...basics,"Content-Type":type,...more}});}
+const safe=(u,hosts)=>u.protocol==="https:"&&!u.username&&!u.password&&!u.port&&hosts.has(u.hostname);
+async function readPage(row,prior){
+ let u=new URL(row.url);
+ const allowed=new Set([u.hostname,...(row.redirectHosts||[])]);
+ const hdr={"User-Agent":"MatricCompass/1.0 (public admissions source monitor)"};
+ // Do not forward validators to any other host after redirects.
+ if(prior?.etag)hdr["If-None-Match"]=prior.etag;
+ if(prior?.modified)hdr["If-Modified-Since"]=prior.modified;
+ for(let n=0;n<3;n++){
+  if(!safe(u,allowed))throw Error("Unapproved destination");
+  const r=await fetch(u.href,{redirect:"manual",signal:AbortSignal.timeout(7000),headers:n?{}:hdr});
+  if(r.status===304&&prior?.fingerprint)return null;
+  if(r.status>=300&&r.status<400){
+   const v=r.headers.get("location");await r.body?.cancel();if(!v)throw Error("Redirect without target");u=new URL(v,u);continue;
+  }
+  if(!r.ok||!r.body){await r.body?.cancel();throw Error("Fetch HTTP "+r.status);}
+  const contentType=r.headers.get("content-type")||"";
+  if(!/text\/html|text\/plain|application\/pdf|application\/xhtml\+xml/i.test(contentType)){await r.body.cancel();throw Error("Unsupported source type");}
+  const reader=r.body.getReader(), blocks=[];let size=0;
+  for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>maximum){await reader.cancel();throw Error("Source exceeds monitor size cap");}blocks.push(value);}
+  const body=new Uint8Array(size);let i=0;
+  for(const block of blocks){body.set(block,i);i+=block.length;}
+  const fingerprint=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",body)),x=>x.toString(16).padStart(2,"0")).join("");
+  const state={fingerprint,etag:r.headers.get("etag"),modified:r.headers.get("last-modified"),url:u.href};
+  if(!prior||prior.fingerprint!==fingerprint){
+   const candidates=[];
+   if(/html/i.test(contentType)){
+    const excerpt=new TextDecoder().decode(body);
+    let count=0;
+    for(const hit of excerpt.matchAll(/href\s*=\s*["']([^"'<>]{1,400})["']/gi)){
+     if(++count>1000||candidates.length>=10)break;
+     if(!/bursar|funding|scholar|financial.aid|prospectus|application.dates|closing.dates/i.test(hit[1]))continue;
+     try{const x=new URL(hit[1].replaceAll("&amp;","&"),u);x.hash="";
+       if(safe(x,allowed)&&!candidates.includes(x.href)&&x.href!==u.href)candidates.push(x.href);
+     }catch{}
+    }
+   }
+   state.candidates=candidates;
+  }
+  return state;
+ }
+ throw Error("Redirect limit");
+}
+export async function scanOne(row,store,now){
+ const key="source:"+row.id;
+ const before=await store.get(key,"json");
+ const checkedAt=now.toISOString();
+ try{
+  const result=await readPage(row,before);
+  const next={...before,...result,checkedAt,error:null};
+  if(result&&(!before||before.fingerprint!==result.fingerprint)){
+   const item={kind:row.kind,source:result.url,checkedAt,candidates:result.candidates,
+    reason:before?.fingerprint?"content-changed":"first-seen",fingerprint:result.fingerprint};
+   await store.put("review:"+row.id+":"+result.fingerprint,JSON.stringify(item),{expirationTtl:60*60*24*45});
+  }
+  await store.put(key,JSON.stringify(next));
+ }catch(e){await store.put(key,JSON.stringify({...before,checkedAt,error:String(e.message).slice(0,150)}));}
+}
+export default {
+ async fetch(request,env){
+  const u=new URL(request.url);
+  if(!["GET","HEAD"].includes(request.method))return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
+  const head=request.method==="HEAD";
+  if(u.pathname==="/"||u.pathname==="/index.html"){
+   const asset=await env.MONITOR.get("release:v041:standalone-html",{type:"arrayBuffer",cacheTtl:60});
+   if(!asset)return new Response("Matric Compass temporarily unavailable. Please retry.",{status:503,headers:basics});
+   return respond(head?null:asset,"text/html; charset=UTF-8",{"Content-Encoding":"gzip","Cache-Control":"no-cache, must-revalidate"});
+  }
+  if(u.pathname==="/updates.json"){
+   const client=u.searchParams.get("client");
+   const key=client==="41"?"approved:app-catalogue-v41":client==="40"?"approved:app-catalogue":"approved:catalogue";
+   const reviewed=await env.MONITOR.get(key,{cacheTtl:60}).catch(()=>null);
+   const fallback=reviewed?null:await env.MONITOR.get("web:v030:feed-fallback",{type:"arrayBuffer",cacheTtl:60}).catch(()=>null);
+   if(!reviewed&&!fallback)return new Response(null,{status:503,headers:basics});
+   return respond(head?null:reviewed??fallback,"application/json; charset=UTF-8",{"Cache-Control":"no-cache, must-revalidate",...(!reviewed?{"Content-Encoding":"gzip"}:{})});
+  }
+  if(u.pathname==="/healthz")return respond(head?null:JSON.stringify({ok:true,mode:"reviewed-catalogue",sources:sources.length}),"application/json; charset=UTF-8");
+  return new Response(null,{status:404});
+ },
+ async scheduled(event,env){
+  const now=new Date(event.scheduledTime);
+  const batch=sources.filter((_,i)=>i%24===now.getUTCHours());
+  for(const row of batch)try{await scanOne(row,env.MONITOR,now);}catch(e){console.error("Monitor write failed",row.id,String(e.message));}
+ }
+};
+

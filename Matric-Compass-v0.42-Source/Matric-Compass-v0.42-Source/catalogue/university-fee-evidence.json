@@ -1,0 +1,158 @@
+{
+  "CPUT": [
+    "unknown",
+    "Check your fee on the official application site",
+    "Amount not confirmed",
+    "https://www.cput.ac.za/enquiries/application-faq"
+  ],
+  "CUT": [
+    "free",
+    "Free to apply",
+    "Published guidance",
+    "https://www.cut.ac.za/fees-and-funding"
+  ],
+  "DUT": [
+    "paid",
+    "CAO fee · see fee grid",
+    "Earlier CAO schedule: R250 on time for South African applicants; R300 on time for international applicants. Timing and applicant category affect the fee. Confirm the current fee before paying.",
+    "https://www.cao.ac.za/download/2027%20Entry%20FAQs.html"
+  ],
+  "MUT": [
+    "paid",
+    "CAO fee · see fee grid",
+    "Earlier CAO schedule: R250 on time for South African applicants; R300 on time for international applicants. Timing and applicant category affect the fee. Confirm the current fee before paying.",
+    "https://www.cao.ac.za/download/2027%20Entry%20FAQs.html"
+  ],
+  "NMU": [
+    "free",
+    "Free for South African citizens",
+    "Published guidance · confirm for your intake",
+    "https://www.mandela.ac.za/getmedia/a2444ae4-f32e-458e-ad9a-ebfa6c7864e7/01guidelines?disposition=attachment#page=1"
+  ],
+  "NWU": [
+    "paid",
+    "R150 for South African applicants",
+    "Earlier fee · confirm for your intake",
+    "https://studies.nwu.ac.za/financial-instant-information"
+  ],
+  "RU": [
+    "paid",
+    "R100",
+    "Published fee · confirm for your intake",
+    "https://ross.ru.ac.za/ugadmissions"
+  ],
+  "SMU": [
+    "paid",
+    "R300, non-refundable",
+    "Earlier fee · confirm for your intake",
+    "https://www.smu.ac.za/students/apply/manual-applications/"
+  ],
+  "SPU": [
+    "free",
+    "Free online in earlier guidance",
+    "Earlier guidance only · confirm for your intake",
+    "https://www.spu.ac.za/wp-content/uploads/2024/04/Applying_FAQs-2024.pdf#page=4"
+  ],
+  "SU": [
+    "paid",
+    "R100 for most South African applicants",
+    "Earlier fee · some applicants are exempt; most international applicants pay R400. Confirm for your intake and category.",
+    "https://www.su.ac.za/en/apply/undergrad/fees/application-fees"
+  ],
+  "TUT": [
+    "paid",
+    "R240",
+    "Earlier fee · confirm for your intake",
+    "https://www.tut.ac.za/media/tshwane-interim/site-content/documents/2027-General-Information-for-First-Year-Enrolment.pdf#page=7"
+  ],
+  "UCT": [
+    "paid",
+    "R100 for South Africa and SADC",
+    "Earlier fee · R300 for other international applicants; exemptions apply. Confirm for your intake and category.",
+    "https://www.student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure"
+  ],
+  "UFH": [
+    "paid",
+    "R120 for South African applicants",
+    "Earlier fee · confirm for your intake",
+    "https://www.ufh.ac.za/apply/apply-undergraduate"
+  ],
+  "UFS": [
+    "free",
+    "Free to apply",
+    "Published guidance",
+    "https://apply.ufs.ac.za/Application/Start"
+  ],
+  "UJ": [
+    "free",
+    "Free online",
+    "Published guidance",
+    "https://www.uj.ac.za/admission-aid/undergraduate/important-information-before-you-apply/"
+  ],
+  "UKZN": [
+    "paid",
+    "CAO fee · see fee grid",
+    "Earlier CAO schedule: R250 on time for South African applicants; R300 on time for international applicants. Timing and applicant category affect the fee. Confirm the current fee before paying.",
+    "https://www.cao.ac.za/download/2027%20Entry%20FAQs.html"
+  ],
+  "UL": [
+    "paid",
+    "R200 for South African applicants",
+    "Earlier fee · R750 for international applicants. Confirm for your intake.",
+    "https://www.ul.ac.za/admissions/undergraduate-studies/"
+  ],
+  "UMP": [
+    "free",
+    "Free to apply",
+    "Published policy · application fees removed from 2027 onwards",
+    "https://www.ump.ac.za/News-and-Events/News/2026/UMP-discontinues-application-fees-%281%29"
+  ],
+  "UNISA": [
+    "paid",
+    "R160, non-refundable",
+    "Earlier fee · check whether you already paid for a Unisa student number. Confirm for your intake.",
+    "https://unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/FAQs"
+  ],
+  "UNIVEN": [
+    "free",
+    "Free online",
+    "Published guidance",
+    "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/"
+  ],
+  "UNIZULU": [
+    "paid",
+    "CAO fee · see fee grid",
+    "Earlier CAO schedule: R250 on time for South African applicants; R300 on time for international applicants. Timing and applicant category affect the fee. Confirm the current fee before paying.",
+    "https://www.cao.ac.za/download/2027%20Entry%20FAQs.html"
+  ],
+  "UP": [
+    "unknown",
+    "Check your fee on the official application site",
+    "Amount not confirmed",
+    "https://www.up.ac.za/online-application"
+  ],
+  "UWC": [
+    "free",
+    "Free online in published guidance",
+    "Confirm for your intake",
+    "https://www.uwc.ac.za/admission-and-financial-aid/apply/undergraduate-applications"
+  ],
+  "VUT": [
+    "paid",
+    "R110",
+    "Earlier fee · confirm for your intake",
+    "https://vut.ac.za/en_gb/how-to-apply/"
+  ],
+  "WITS": [
+    "paid",
+    "R100 for South African applicants",
+    "Earlier fee · other applicant categories may differ. Confirm for your intake.",
+    "https://www.wits.ac.za/undergraduate/apply-to-wits/"
+  ],
+  "WSU": [
+    "paid",
+    "R100, non-refundable",
+    "Earlier fee · confirm for your intake",
+    "https://www.wsu.ac.za/index.php/af/application-and-registration/how-to-apply-the-process"
+  ]
+}
